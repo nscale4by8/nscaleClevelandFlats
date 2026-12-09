@@ -7,7 +7,7 @@ The Hyde Building is the first complete large structure I have designed from scr
 
 ![The Hyde Building](modelHydeSetting2.png) 
 
-I held off designing prototype buildings because I couldn't quite get my printer to print N-Scale bricks. One advantage of the Hyde building is the prototype's cast iron facade - there are no bricks on the front. I like the cast iron look and found many prototype examples. Sadly, after I was satisfied with my 3D model and printed the facade, it languished without companion walls. I needed to made a modeling/printing approach breakthrough to make further progress.
+I held off designing prototype buildings because I couldn't quite get my printer to print N-Scale bricks. One advantage of the Hyde building is the prototype's cast iron facade - there are no bricks on the front. I like the cast iron look and found many prototype examples. Sadly, after I was satisfied with my 3D model and printed the facade, it languished without companion walls. I needed a modeling/printing approach breakthrough to make further progress.
 
 Trying something different, I designed interlocking components for reinforced concrete buildings with concrete block curtain walls like the one in the background here. ![Image Concrete Overpass](modelRetainingWalls.png) I just don't find such buildings intriguing enough to invest a lot of time designing them. I'll probably use the designs for some nondescript buildings here and there. I just don' see them as focal points on the layout.
 
